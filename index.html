@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetPlanet - Tudo para o seu pet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐾 PetPlanet</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="fidelidade.html">Fidelidade</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>Bem-vindo à PetPlanet!</h2>
+    <p>Os melhores produtos e mimos para o seu melhor amigo.</p>
+  </section>
+
+  <main>
+    <h2>Nossos Produtos</h2>
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="image/raçao premium.jpg" alt="Ração Premium Cães Adultos">
+        <h3>Ração Premium Cães Adultos</h3>
+        <p>Nutrição completa e sabor irresistível.</p>
+        <span class="price">R$ 79,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Ração Premium')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/coleira anti pulgas.webp" alt="Coleira Antipulgas PetSafe">
+        <h3>Coleira Antipulgas PetSafe</h3>
+        <p>Proteção eficaz por até 8 meses.</p>
+        <span class="price">R$ 49,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Coleira Antipulgas')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/cama para cachorro.webp" alt="Caminha Super Conforto">
+        <h3>Caminha Super Conforto</h3>
+        <p>Feita com tecido lavável e espuma macia.</p>
+        <span class="price">R$ 159,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Caminha Conforto')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Brinquedo Mordedor Osso.webp" alt="Brinquedo Mordedor Osso">
+        <h3>Brinquedo Mordedor Osso</h3>
+        <p>Ideal para fortalecer os dentes do seu pet.</p>
+        <span class="price">R$ 24,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Brinquedo Osso')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Areia Higiênica Natural.webp" alt="Areia Higiênica Natural">
+        <h3>Areia Higiênica Natural</h3>
+        <p>100% biodegradável e com alta absorção.</p>
+        <span class="price">R$ 34,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Areia Natural')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Coleira com Pingente.jpg" alt="Coleira com Pingente">
+        <h3>Coleira com Pingente</h3>
+        <p>Estilo e segurança para o seu pet.</p>
+        <span class="price">R$ 29,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Coleira Pingente')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Petiscos Naturais 200g.webp" alt="Petiscos Naturais 200g">
+        <h3>Petiscos Naturais 200g</h3>
+        <p>Feitos com ingredientes selecionados.</p>
+        <span class="price">R$ 22,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Petiscos Naturais')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Shampoo Neutro para Cães.jpg" alt="Shampoo Neutro para Cães">
+        <h3>Shampoo Neutro para Cães</h3>
+        <p>Limpeza suave e fragrância agradável.</p>
+        <span class="price">R$ 19,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Shampoo Neutro')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Bebedouro Automático 2L.jpg" alt="Bebedouro Automático 2L">
+        <h3>Bebedouro Automático 2L</h3>
+        <p>Água fresca o tempo todo.</p>
+        <span class="price">R$ 99,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Bebedouro Automático')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Casinha Portátil PetHouse.webp" alt="Casinha Portátil PetHouse">
+        <h3>Casinha Portátil PetHouse</h3>
+        <p>Perfeita para viagens e ambientes internos.</p>
+        <span class="price">R$ 189,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Casinha PetHouse')">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="product">
+        <img src="image/Raspador de Pelos PetCare.jpg" alt="Raspador de Pelos PetCare">
+        <h3>Raspador de Pelos PetCare</h3>
+        <p>Remove pelos soltos com facilidade.</p>
+        <span class="price">R$ 39,90</span>
+        <button class="btn" onclick="adicionarCarrinho('Raspador PetCare')">Adicionar ao carrinho</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 PetPlanet - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
